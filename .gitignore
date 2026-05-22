@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local project copies and generated logs
+MapleStoryAutoLevelUp/
+log/
+release_upload_work/
+
+# Original archives may contain local config values; publish the sanitized archive instead.
+MapleStoryAutoLevelUp.zip
+MapleStoryAutoLevelUp-windows-test-p0-20260519.zip
+MapleStoryAutoLevelUp-windows-test-p0-20260521.zip
+
+# Local notes and screenshots
+screenshot-*.png
+*.docx
